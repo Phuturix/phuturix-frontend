@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "cross-env ENV_FILE=.env next dev -p 8080",
-    "build": "next build",
+    "dev": "node init && cross-env ENV_FILE=.env next dev -p 8080",
+    "build": "node init && next build",
     "serve": "cross-env ENV_FILE=.env npm run build && serve out",
     "lint": "next lint",
     "test": "vitest"
